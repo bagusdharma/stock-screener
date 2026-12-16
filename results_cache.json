@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T16:59:25.358779",
+  "generated_at": "2026-12-16T20:39:52.791593",
   "total": 957,
   "data": [
     {
@@ -4615,7 +4615,7 @@
       "roe": 8.349,
       "der": 0.016,
       "net_profit_margin": 57.126,
-      "market_cap": 10038521364480.0,
+      "market_cap": 10039048798208.0,
       "yield_ttm": 0.0,
       "div_streak": 0,
       "div_amount_ttm": 0.0,
@@ -8559,7 +8559,7 @@
         "ma": "Downtrend",
         "vol_trend": "Normal",
         "momentum": -20.6,
-        "mfi": 32.2,
+        "mfi": 31.9,
         "obv": "Confirm Down"
       }
     },
@@ -9952,7 +9952,7 @@
         "ma": "Uptrend Kuat",
         "vol_trend": "Lemah",
         "momentum": 94.8,
-        "mfi": 63.7,
+        "mfi": 63.1,
         "obv": "Netral"
       }
     },
@@ -10358,7 +10358,7 @@
         "ma": "Di Atas MA200",
         "vol_trend": "Normal",
         "momentum": -9.8,
-        "mfi": 62.8,
+        "mfi": 62.9,
         "obv": "Netral"
       }
     },
@@ -10422,7 +10422,7 @@
       "roe": 2.98,
       "der": 0.5044299999999999,
       "net_profit_margin": 4.025,
-      "market_cap": 3222505259008.0,
+      "market_cap": 3222505521152.0,
       "yield_ttm": 0.027777777777777776,
       "div_streak": 2,
       "div_amount_ttm": 0.04,
@@ -11655,7 +11655,7 @@
       "sub_sector": "",
       "price": 334.0,
       "harga_lot": 33400,
-      "pe": 35.157894,
+      "pe": 35.343918,
       "pbv": null,
       "roe": 6.755999999999999,
       "der": 0.80459,
@@ -13338,7 +13338,7 @@
         "ma": "Downtrend",
         "vol_trend": "Normal",
         "momentum": -34.4,
-        "mfi": 35.1,
+        "mfi": 34.9,
         "obv": "Netral"
       }
     },
@@ -14098,7 +14098,7 @@
         "ma": "Downtrend",
         "vol_trend": "Normal",
         "momentum": -16.2,
-        "mfi": 53.3,
+        "mfi": 53.2,
         "obv": "Netral"
       }
     },
@@ -15076,7 +15076,7 @@
         "ma": "Di Atas MA200",
         "vol_trend": "Normal",
         "momentum": 1.2,
-        "mfi": 66.9,
+        "mfi": 67.0,
         "obv": "Netral"
       }
     },
@@ -16220,7 +16220,7 @@
         "ma": "Downtrend",
         "vol_trend": "Normal",
         "momentum": -14.5,
-        "mfi": 37.8,
+        "mfi": 37.9,
         "obv": "Confirm Down"
       }
     },
@@ -26372,7 +26372,7 @@
         "ma": "Downtrend",
         "vol_trend": "Normal",
         "momentum": -34.4,
-        "mfi": 67.3,
+        "mfi": 67.2,
         "obv": "Netral"
       }
     },
@@ -26905,7 +26905,7 @@
         "ma": "Downtrend",
         "vol_trend": "Distribusi",
         "momentum": -36.9,
-        "mfi": 74.5,
+        "mfi": 74.3,
         "obv": "Netral"
       }
     },
@@ -29068,7 +29068,7 @@
       "roe": -0.091,
       "der": null,
       "net_profit_margin": -0.728,
-      "market_cap": 5534075846656.0,
+      "market_cap": 5614906900480.0,
       "yield_ttm": 0.0,
       "div_streak": 1,
       "div_amount_ttm": 0.0,
@@ -32905,7 +32905,7 @@
         "ma": "Downtrend",
         "vol_trend": "Distribusi",
         "momentum": -38.2,
-        "mfi": 83.8,
+        "mfi": 83.9,
         "obv": "Confirm Down"
       }
     },
@@ -34386,7 +34386,7 @@
         "ma": "Downtrend",
         "vol_trend": "Normal",
         "momentum": -51.5,
-        "mfi": 47.5,
+        "mfi": 47.6,
         "obv": "Confirm Down"
       }
     },
@@ -35288,7 +35288,7 @@
         "ma": "Downtrend",
         "vol_trend": "Normal",
         "momentum": -31.5,
-        "mfi": 68.1,
+        "mfi": 68.2,
         "obv": "Netral"
       }
     },
@@ -41039,7 +41039,7 @@
       "roe": -12.397,
       "der": 1.5590899999999999,
       "net_profit_margin": -11.8710004,
-      "market_cap": 440048844800.0,
+      "market_cap": 440048975872.0,
       "yield_ttm": 0.0,
       "div_streak": 0,
       "div_amount_ttm": 0.0,
