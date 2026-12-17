@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T16:58:20.974294",
+  "generated_at": "2026-12-17T20:22:03.531937",
   "total": 957,
   "data": [
     {
@@ -3169,7 +3169,7 @@
         "ma": "Di Atas MA200",
         "vol_trend": "Normal",
         "momentum": 5.4,
-        "mfi": 50.3,
+        "mfi": 50.2,
         "obv": "Netral"
       }
     },
@@ -4565,7 +4565,7 @@
       "roe": 8.349,
       "der": 0.016,
       "net_profit_margin": 57.126,
-      "market_cap": 9970755043328.0,
+      "market_cap": 9971018235904.0,
       "yield_ttm": 0.0,
       "div_streak": 0,
       "div_amount_ttm": 0.0,
@@ -7947,7 +7947,7 @@
         "ma": "Downtrend",
         "vol_trend": "Normal",
         "momentum": -42.2,
-        "mfi": 22.9,
+        "mfi": 23.0,
         "obv": "Netral"
       }
     },
@@ -10512,7 +10512,7 @@
         "ma": "Di Atas MA200",
         "vol_trend": "Lemah",
         "momentum": -9.8,
-        "mfi": 67.0,
+        "mfi": 66.9,
         "obv": "Bearish Div"
       }
     },
@@ -12618,7 +12618,7 @@
         "ma": "Di Atas MA50",
         "vol_trend": "Lemah",
         "momentum": 5.9,
-        "mfi": 58.7,
+        "mfi": 59.2,
         "obv": "Confirm Up"
       }
     },
@@ -13389,7 +13389,7 @@
         "ma": "Downtrend",
         "vol_trend": "Normal",
         "momentum": -30.1,
-        "mfi": 33.2,
+        "mfi": 33.3,
         "obv": "Netral"
       }
     },
@@ -13437,7 +13437,7 @@
         "ma": "Downtrend",
         "vol_trend": "Normal",
         "momentum": -36.6,
-        "mfi": 13.4,
+        "mfi": 13.3,
         "obv": "Netral"
       }
     },
@@ -18894,7 +18894,7 @@
         "ma": "Di Atas MA50",
         "vol_trend": "Lemah",
         "momentum": -2.0,
-        "mfi": 58.3,
+        "mfi": 58.2,
         "obv": "Netral"
       }
     },
@@ -19254,7 +19254,7 @@
         "ma": "Downtrend",
         "vol_trend": "Normal",
         "momentum": -19.8,
-        "mfi": 45.4,
+        "mfi": 45.3,
         "obv": "Netral"
       }
     },
@@ -20352,7 +20352,7 @@
         "ma": "Downtrend",
         "vol_trend": "Normal",
         "momentum": -25.6,
-        "mfi": 49.9,
+        "mfi": 49.7,
         "obv": "Netral"
       }
     },
@@ -20715,7 +20715,7 @@
         "ma": "Downtrend",
         "vol_trend": "Normal",
         "momentum": -27.5,
-        "mfi": 37.1,
+        "mfi": 37.2,
         "obv": "Netral"
       }
     },
@@ -28216,7 +28216,7 @@
         "ma": "Downtrend",
         "vol_trend": "Normal",
         "momentum": -33.3,
-        "mfi": 42.7,
+        "mfi": 42.8,
         "obv": "Netral"
       }
     },
@@ -29065,7 +29065,7 @@
       "roe": -0.091,
       "der": null,
       "net_profit_margin": -0.728,
-      "market_cap": 5406947540992.0,
+      "market_cap": 5399473815552.0,
       "yield_ttm": 0.0,
       "div_streak": 1,
       "div_amount_ttm": 0.0,
@@ -30554,7 +30554,7 @@
         "ma": "Downtrend",
         "vol_trend": "Normal",
         "momentum": -21.7,
-        "mfi": 49.5,
+        "mfi": 49.6,
         "obv": "Netral"
       }
     },
@@ -32486,7 +32486,7 @@
         "ma": "Downtrend",
         "vol_trend": "Normal",
         "momentum": -48.5,
-        "mfi": 10.2,
+        "mfi": 10.3,
         "obv": "Confirm Down"
       }
     },
@@ -37140,7 +37140,7 @@
         "ma": "Downtrend",
         "vol_trend": "Normal",
         "momentum": -25.0,
-        "mfi": 45.6,
+        "mfi": 45.5,
         "obv": "Confirm Down"
       }
     },
@@ -38059,10 +38059,10 @@
       "price": 228.0,
       "harga_lot": 22800,
       "pe": 178.125,
-      "pbv": 1.8473954,
-      "roe": -1.2949999,
+      "pbv": 1.8784449,
+      "roe": -2.9000001,
       "der": null,
-      "net_profit_margin": -2.29,
+      "net_profit_margin": -5.4419998,
       "market_cap": 228000006144.0,
       "yield_ttm": 0.0,
       "div_streak": 0,
@@ -38074,7 +38074,7 @@
       "label": "JUAL",
       "sub_label": "JUAL — fundamental buruk",
       "komponen": {
-        "A_kualitas": 8,
+        "A_kualitas": 7,
         "B_dividen": 0,
         "C_growth": 0,
         "D_valuasi": 0,
@@ -38082,7 +38082,7 @@
       },
       "penalti_total": -40,
       "penalti_detail": [
-        "ROE negatif (-1.3%): -10",
+        "ROE negatif (-2.9%): -10",
         "Rugi berturut-turut: -10",
         "PER extreme (178.1x): -5",
         "Data rendah (65%): -15"
@@ -38090,7 +38090,7 @@
       "alasan": [
         "MA: Downtrend",
         "MACD: Bullish Lemah",
-        "ROE negatif (-1.3%): -10",
+        "ROE negatif (-2.9%): -10",
         "Rugi berturut-turut: -10",
         "PER extreme (178.1x): -5",
         "Data rendah (65%): -15"
