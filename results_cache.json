@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T17:04:26.855230",
+  "generated_at": "2026-12-21T22:09:49.858209",
   "total": 957,
   "data": [
     {
@@ -10981,7 +10981,7 @@
         "ma": "Uptrend Kuat",
         "vol_trend": "Lemah",
         "momentum": 4.8,
-        "mfi": 45.9,
+        "mfi": 45.8,
         "obv": "Confirm Up"
       }
     },
@@ -19831,7 +19831,7 @@
         "ma": "Downtrend",
         "vol_trend": "Normal",
         "momentum": -2.9,
-        "mfi": 34.5,
+        "mfi": 34.4,
         "obv": "Confirm Down"
       }
     },
@@ -23387,7 +23387,7 @@
         "ma": "Downtrend",
         "vol_trend": "Normal",
         "momentum": -31.1,
-        "mfi": 67.6,
+        "mfi": 67.8,
         "obv": "Netral"
       }
     },
@@ -26439,7 +26439,7 @@
         "ma": "Di Atas MA200",
         "vol_trend": "Normal",
         "momentum": -28.3,
-        "mfi": 71.0,
+        "mfi": 70.9,
         "obv": "Netral"
       }
     },
@@ -27974,7 +27974,7 @@
         "ma": "Downtrend",
         "vol_trend": "Normal",
         "momentum": -31.7,
-        "mfi": 40.5,
+        "mfi": 40.4,
         "obv": "Netral"
       }
     },
@@ -29434,7 +29434,7 @@
         "ma": "Di Atas MA50",
         "vol_trend": "Normal",
         "momentum": -34.0,
-        "mfi": 54.4,
+        "mfi": 54.7,
         "obv": "Netral"
       }
     },
