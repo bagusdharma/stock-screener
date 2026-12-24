@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T16:56:28.261244",
+  "generated_at": "2026-12-24T21:05:07.747420",
   "total": 957,
   "data": [
     {
@@ -4736,7 +4736,7 @@
       "penalti_total": 0,
       "penalti_detail": [],
       "alasan": [
-        "ROE 18.1% — termasuk 9% teratas di sektornya",
+        "ROE 18.1% — termasuk 8% teratas di sektornya",
         "Dividen ±Rp 111/lembar setahun (yield 8.3%)",
         "Dividen 6 tahun berturut",
         "Rev CAGR 3Y 6.5%",
@@ -4818,7 +4818,7 @@
       "roe": 9.350999999999999,
       "der": 0.989,
       "net_profit_margin": 9.041,
-      "market_cap": 2365365682176.0,
+      "market_cap": 2531249881088.0,
       "yield_ttm": 6.025296296296296,
       "div_streak": 9,
       "div_amount_ttm": 32.54,
@@ -5460,7 +5460,7 @@
       "penalti_total": 0,
       "penalti_detail": [],
       "alasan": [
-        "ROE 14.2% — termasuk 27% teratas di sektornya",
+        "ROE 14.2% — termasuk 25% teratas di sektornya",
         "Dividen ±Rp 7/lembar setahun (yield 1.9%)",
         "Dividen 10 tahun berturut",
         "Rev CAGR 3Y 6.5%",
@@ -6496,7 +6496,7 @@
         "Yield trap (10.2%): -5"
       ],
       "alasan": [
-        "ROE 16.3% — termasuk 18% teratas di sektornya",
+        "ROE 16.3% — termasuk 17% teratas di sektornya",
         "Dividen ±Rp 223/lembar setahun (yield 10.2%)",
         "Dividen 23 tahun berturut",
         "Rev CAGR 3Y -0.1%",
@@ -7499,7 +7499,7 @@
       "roe": 4.5539998,
       "der": 0.27806000000000003,
       "net_profit_margin": 17.326,
-      "market_cap": 2692579328000.0,
+      "market_cap": 2693337972736.0,
       "yield_ttm": 0.0,
       "div_streak": 9,
       "div_amount_ttm": 0.0,
@@ -8779,7 +8779,7 @@
       "sub_sector": "",
       "price": 585.0,
       "harga_lot": 58500,
-      "pe": 16.723843,
+      "pe": 17.015707,
       "pbv": 3.619288,
       "roe": 22.45,
       "der": 10.481,
@@ -10319,7 +10319,7 @@
       "roe": 2.98,
       "der": 0.5044299999999999,
       "net_profit_margin": 4.025,
-      "market_cap": 3244883968000.0,
+      "market_cap": 3244884492288.0,
       "yield_ttm": 0.027586206896551724,
       "div_streak": 2,
       "div_amount_ttm": 0.04,
@@ -11423,7 +11423,7 @@
       "penalti_total": 0,
       "penalti_detail": [],
       "alasan": [
-        "ROE 12.0% — termasuk 36% teratas di sektornya",
+        "ROE 12.0% — termasuk 33% teratas di sektornya",
         "Dividen ±Rp 47/lembar setahun (yield 3.5%)",
         "Dividen 11 tahun berturut",
         "Rev CAGR 3Y 1.9%",
@@ -16704,7 +16704,7 @@
       "sub_sector": "",
       "price": 9100.0,
       "harga_lot": 910000,
-      "pe": 9.748676,
+      "pe": 9.748781,
       "pbv": 3.1181788,
       "roe": 46.115002,
       "der": 0.38232,
@@ -16854,55 +16854,6 @@
         "momentum": 16.3,
         "mfi": 87.2,
         "obv": "Confirm Up"
-      }
-    },
-    {
-      "ticker": "APEX.JK",
-      "name": "",
-      "sector": "Unknown",
-      "sub_sector": "",
-      "price": 123.0,
-      "harga_lot": 12300,
-      "pe": 4.5572433,
-      "pbv": null,
-      "roe": 10.836001000000001,
-      "der": 1.49912,
-      "net_profit_margin": 11.885,
-      "market_cap": 463040512000.0,
-      "yield_ttm": 0.0,
-      "div_streak": 1,
-      "div_amount_ttm": 0.0,
-      "revenue_cagr_3y": 1.3253013219862497,
-      "earnings_cagr_3y": null,
-      "skor_total": 42,
-      "skor_raw": 28,
-      "label": "JUAL",
-      "sub_label": "JUAL — banyak red flag",
-      "komponen": {
-        "A_kualitas": 24,
-        "B_dividen": 2,
-        "C_growth": 1,
-        "D_valuasi": 0,
-        "E_teknikal": 1
-      },
-      "penalti_total": 0,
-      "penalti_detail": [],
-      "alasan": [
-        "ROE 10.8% — termasuk 24% teratas di sektornya",
-        "Dividen 1 tahun berturut",
-        "Rev CAGR 3Y 1.3%",
-        "MA: Downtrend",
-        "MACD: Bearish"
-      ],
-      "data_completeness": 0.765,
-      "teknikal": {
-        "rsi": 35.4,
-        "macd": "Bearish",
-        "ma": "Downtrend",
-        "vol_trend": "Normal",
-        "momentum": -29.3,
-        "mfi": 30.5,
-        "obv": "Netral"
       }
     },
     {
@@ -18186,6 +18137,55 @@
         "momentum": -23.8,
         "mfi": 19.9,
         "obv": "Bullish Div"
+      }
+    },
+    {
+      "ticker": "APEX.JK",
+      "name": "",
+      "sector": "Unknown",
+      "sub_sector": "",
+      "price": 123.0,
+      "harga_lot": 12300,
+      "pe": 4.5572433,
+      "pbv": null,
+      "roe": 10.836001000000001,
+      "der": 1.5797999999999999,
+      "net_profit_margin": 11.885,
+      "market_cap": 463040512000.0,
+      "yield_ttm": 0.0,
+      "div_streak": 1,
+      "div_amount_ttm": 0.0,
+      "revenue_cagr_3y": 1.3253013219862497,
+      "earnings_cagr_3y": null,
+      "skor_total": 39,
+      "skor_raw": 26,
+      "label": "JUAL",
+      "sub_label": "JUAL — banyak red flag",
+      "komponen": {
+        "A_kualitas": 22,
+        "B_dividen": 2,
+        "C_growth": 1,
+        "D_valuasi": 0,
+        "E_teknikal": 1
+      },
+      "penalti_total": 0,
+      "penalti_detail": [],
+      "alasan": [
+        "ROE 10.8% — termasuk 24% teratas di sektornya",
+        "Dividen 1 tahun berturut",
+        "Rev CAGR 3Y 1.3%",
+        "MA: Downtrend",
+        "MACD: Bearish"
+      ],
+      "data_completeness": 0.765,
+      "teknikal": {
+        "rsi": 35.4,
+        "macd": "Bearish",
+        "ma": "Downtrend",
+        "vol_trend": "Normal",
+        "momentum": -29.3,
+        "mfi": 30.5,
+        "obv": "Netral"
       }
     },
     {
@@ -26171,6 +26171,60 @@
       }
     },
     {
+      "ticker": "EXCL.JK",
+      "name": "",
+      "sector": "Infrastructure",
+      "sub_sector": "",
+      "price": 1815.0,
+      "harga_lot": 181500,
+      "pe": null,
+      "pbv": 1.1688291,
+      "roe": -11.328000000000001,
+      "der": 2.20251,
+      "net_profit_margin": -7.189000399999999,
+      "market_cap": 33032752857088.0,
+      "yield_ttm": 7.008264462809917,
+      "div_streak": 6,
+      "div_amount_ttm": 127.2,
+      "revenue_cagr_3y": 13.354569526810112,
+      "earnings_cagr_3y": null,
+      "skor_total": 14,
+      "skor_raw": 9,
+      "label": "JUAL",
+      "sub_label": "JUAL — fundamental buruk",
+      "komponen": {
+        "A_kualitas": 6,
+        "B_dividen": 16,
+        "C_growth": 5,
+        "D_valuasi": 0,
+        "E_teknikal": 2
+      },
+      "penalti_total": -20,
+      "penalti_detail": [
+        "ROE negatif (-11.3%): -10",
+        "Rugi berturut-turut: -10"
+      ],
+      "alasan": [
+        "Dividen ±Rp 127/lembar setahun (yield 7.0%)",
+        "Dividen 6 tahun berturut",
+        "Rev CAGR 3Y 13.4%",
+        "MA: Di Atas MA50",
+        "MACD: Bearish Lemah",
+        "ROE negatif (-11.3%): -10",
+        "Rugi berturut-turut: -10"
+      ],
+      "data_completeness": 0.824,
+      "teknikal": {
+        "rsi": 51.1,
+        "macd": "Bearish Lemah",
+        "ma": "Di Atas MA50",
+        "vol_trend": "Normal",
+        "momentum": -21.4,
+        "mfi": 53.8,
+        "obv": "Confirm Up"
+      }
+    },
+    {
       "ticker": "HOKI.JK",
       "name": "",
       "sector": "Consumer Non-Cyclical",
@@ -27432,60 +27486,6 @@
         "momentum": -25.0,
         "mfi": 53.7,
         "obv": "Netral"
-      }
-    },
-    {
-      "ticker": "EXCL.JK",
-      "name": "",
-      "sector": "Infrastructure",
-      "sub_sector": "",
-      "price": 1815.0,
-      "harga_lot": 181500,
-      "pe": null,
-      "pbv": 1.1688291,
-      "roe": -11.328000000000001,
-      "der": 2.20251,
-      "net_profit_margin": -7.189000399999999,
-      "market_cap": 33032752857088.0,
-      "yield_ttm": 7.008264462809917,
-      "div_streak": 6,
-      "div_amount_ttm": 127.2,
-      "revenue_cagr_3y": 13.354569526810112,
-      "earnings_cagr_3y": null,
-      "skor_total": 9,
-      "skor_raw": 6,
-      "label": "JUAL",
-      "sub_label": "JUAL — fundamental buruk",
-      "komponen": {
-        "A_kualitas": 3,
-        "B_dividen": 16,
-        "C_growth": 5,
-        "D_valuasi": 0,
-        "E_teknikal": 2
-      },
-      "penalti_total": -20,
-      "penalti_detail": [
-        "ROE negatif (-11.3%): -10",
-        "Rugi berturut-turut: -10"
-      ],
-      "alasan": [
-        "Dividen ±Rp 127/lembar setahun (yield 7.0%)",
-        "Dividen 6 tahun berturut",
-        "Rev CAGR 3Y 13.4%",
-        "MA: Di Atas MA50",
-        "MACD: Bearish Lemah",
-        "ROE negatif (-11.3%): -10",
-        "Rugi berturut-turut: -10"
-      ],
-      "data_completeness": 0.824,
-      "teknikal": {
-        "rsi": 51.1,
-        "macd": "Bearish Lemah",
-        "ma": "Di Atas MA50",
-        "vol_trend": "Normal",
-        "momentum": -21.4,
-        "mfi": 53.8,
-        "obv": "Confirm Up"
       }
     },
     {
@@ -44781,7 +44781,7 @@
       "label": "JUAL",
       "sub_label": "JUAL — fundamental buruk",
       "komponen": {
-        "A_kualitas": 0,
+        "A_kualitas": 3,
         "B_dividen": 10,
         "C_growth": 0,
         "D_valuasi": 7,
@@ -49760,9 +49760,9 @@
       "harga_lot": 18800,
       "pe": null,
       "pbv": null,
-      "roe": null,
-      "der": null,
-      "net_profit_margin": null,
+      "roe": -100.0,
+      "der": 57.65551000000001,
+      "net_profit_margin": -31.105,
       "market_cap": null,
       "yield_ttm": 0.0,
       "div_streak": 1,
@@ -49772,28 +49772,32 @@
       "skor_total": 0,
       "skor_raw": 0,
       "label": "JUAL",
-      "sub_label": "JUAL — data tidak cukup",
+      "sub_label": "JUAL — fundamental buruk",
       "komponen": {
-        "A_kualitas": 8,
+        "A_kualitas": 0,
         "B_dividen": 2,
         "C_growth": 0,
         "D_valuasi": 0,
         "E_teknikal": 0
       },
-      "penalti_total": -30,
+      "penalti_total": -48,
       "penalti_detail": [
+        "ROE negatif (-100.0%): -10",
         "Rugi berturut-turut: -10",
         "Revenue turun: -5",
-        "Data rendah (35%): -15"
+        "DER tinggi 57.7x: -8",
+        "Data rendah (59%): -15"
       ],
       "alasan": [
         "Dividen 1 tahun berturut",
         "Rev CAGR 3Y -16.8%",
+        "ROE negatif (-100.0%): -10",
         "Rugi berturut-turut: -10",
         "Revenue turun: -5",
-        "Data rendah (35%): -15"
+        "DER tinggi 57.7x: -8",
+        "Data rendah (59%): -15"
       ],
-      "data_completeness": 0.353,
+      "data_completeness": 0.588,
       "teknikal": {
         "rsi": null,
         "macd": null,
