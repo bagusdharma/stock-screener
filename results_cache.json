@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T13:43:55.149113",
+  "generated_at": "2027-01-01T16:42:16.261988",
   "total": 957,
   "data": [
     {
@@ -20878,9 +20878,9 @@
       "harga_lot": 10800,
       "pe": 9.818182,
       "pbv": 0.4758925,
-      "roe": 1.1770001,
+      "roe": 1.097,
       "der": 12.368,
-      "net_profit_margin": 1.9720000000000002,
+      "net_profit_margin": 1.839,
       "market_cap": 1072713760768.0,
       "yield_ttm": 3.205416666666667,
       "div_streak": 4,
@@ -20903,7 +20903,7 @@
         "DER tinggi 12.4x: -8"
       ],
       "alasan": [
-        "ROE 1.2%",
+        "ROE 1.1%",
         "Dividen ±Rp 3/lembar setahun (yield 3.2%)",
         "Dividen 4 tahun berturut",
         "Rev CAGR 3Y 7.9%",
@@ -23643,6 +23643,57 @@
       }
     },
     {
+      "ticker": "CLAY.JK",
+      "name": "",
+      "sector": "Unknown",
+      "sub_sector": "",
+      "price": 2890.0,
+      "harga_lot": 289000,
+      "pe": null,
+      "pbv": null,
+      "roe": 100.0,
+      "der": 6.3099099999999995,
+      "net_profit_margin": 18.947001,
+      "market_cap": 7427299737600.0,
+      "yield_ttm": 0.0,
+      "div_streak": 0,
+      "div_amount_ttm": 0.0,
+      "revenue_cagr_3y": 4.009787993448222,
+      "earnings_cagr_3y": null,
+      "skor_total": 24,
+      "skor_raw": 16,
+      "label": "JUAL",
+      "sub_label": "JUAL — banyak red flag",
+      "komponen": {
+        "A_kualitas": 20,
+        "B_dividen": 0,
+        "C_growth": 3,
+        "D_valuasi": 0,
+        "E_teknikal": 1
+      },
+      "penalti_total": -8,
+      "penalti_detail": [
+        "DER tinggi 6.3x: -8"
+      ],
+      "alasan": [
+        "ROE 100.0% — termasuk 1% teratas di sektornya",
+        "Rev CAGR 3Y 4.0%",
+        "MA: Di Atas MA200",
+        "MACD: Bearish",
+        "DER tinggi 6.3x: -8"
+      ],
+      "data_completeness": 0.706,
+      "teknikal": {
+        "rsi": 43.9,
+        "macd": "Bearish",
+        "ma": "Di Atas MA200",
+        "vol_trend": "Normal",
+        "momentum": 3.6,
+        "mfi": 60.4,
+        "obv": "Netral"
+      }
+    },
+    {
       "ticker": "IMJS.JK",
       "name": "",
       "sector": "Unknown",
@@ -25530,59 +25581,6 @@
         "vol_trend": "Normal",
         "momentum": -22.1,
         "mfi": 81.3,
-        "obv": "Netral"
-      }
-    },
-    {
-      "ticker": "CLAY.JK",
-      "name": "",
-      "sector": "Unknown",
-      "sub_sector": "",
-      "price": 2890.0,
-      "harga_lot": 289000,
-      "pe": 195.95537,
-      "pbv": null,
-      "roe": 100.0,
-      "der": 6.3099099999999995,
-      "net_profit_margin": 18.947001,
-      "market_cap": 7427299737600.0,
-      "yield_ttm": 0.0,
-      "div_streak": 0,
-      "div_amount_ttm": 0.0,
-      "revenue_cagr_3y": 4.009787993448222,
-      "earnings_cagr_3y": null,
-      "skor_total": 16,
-      "skor_raw": 11,
-      "label": "JUAL",
-      "sub_label": "JUAL — banyak red flag",
-      "komponen": {
-        "A_kualitas": 20,
-        "B_dividen": 0,
-        "C_growth": 3,
-        "D_valuasi": 0,
-        "E_teknikal": 1
-      },
-      "penalti_total": -13,
-      "penalti_detail": [
-        "DER tinggi 6.3x: -8",
-        "PER extreme (196.0x): -5"
-      ],
-      "alasan": [
-        "ROE 100.0% — termasuk 1% teratas di sektornya",
-        "Rev CAGR 3Y 4.0%",
-        "MA: Di Atas MA200",
-        "MACD: Bearish",
-        "DER tinggi 6.3x: -8",
-        "PER extreme (196.0x): -5"
-      ],
-      "data_completeness": 0.765,
-      "teknikal": {
-        "rsi": 43.9,
-        "macd": "Bearish",
-        "ma": "Di Atas MA200",
-        "vol_trend": "Normal",
-        "momentum": 3.6,
-        "mfi": 60.4,
         "obv": "Netral"
       }
     },
