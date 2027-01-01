@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T22:22:50.223697",
+  "generated_at": "2027-01-02T01:04:06.102494",
   "total": 957,
   "data": [
     {
@@ -12878,58 +12878,6 @@
       }
     },
     {
-      "ticker": "SMMA.JK",
-      "name": "",
-      "sector": "Unknown",
-      "sub_sector": "",
-      "price": 20550.0,
-      "harga_lot": 2055000,
-      "pe": 80.90233,
-      "pbv": 4.9442906,
-      "roe": 4.715,
-      "der": 0.47267000000000003,
-      "net_profit_margin": 3.9130002,
-      "market_cap": 130855506804736.0,
-      "yield_ttm": 0.0,
-      "div_streak": 9,
-      "div_amount_ttm": 0.0,
-      "revenue_cagr_3y": 5.125923708904545,
-      "earnings_cagr_3y": 34.29690428115393,
-      "skor_total": 54,
-      "skor_raw": 37,
-      "label": "JUAL",
-      "sub_label": "JUAL — skor rendah",
-      "komponen": {
-        "A_kualitas": 20,
-        "B_dividen": 8,
-        "C_growth": 14,
-        "D_valuasi": 0,
-        "E_teknikal": 0
-      },
-      "penalti_total": -5,
-      "penalti_detail": [
-        "PER extreme (80.9x): -5"
-      ],
-      "alasan": [
-        "ROE 4.7%",
-        "Dividen 9 tahun berturut",
-        "Rev CAGR 3Y 5.1%",
-        "MA: Di Atas MA200",
-        "MACD: Bearish",
-        "PER extreme (80.9x): -5"
-      ],
-      "data_completeness": 0.882,
-      "teknikal": {
-        "rsi": 14.5,
-        "macd": "Bearish",
-        "ma": "Di Atas MA200",
-        "vol_trend": "Normal",
-        "momentum": 3.0,
-        "mfi": 0.0,
-        "obv": "Netral"
-      }
-    },
-    {
       "ticker": "AMRT.JK",
       "name": "",
       "sector": "Consumer Cyclical",
@@ -14571,6 +14519,57 @@
         "vol_trend": "Normal",
         "momentum": -30.1,
         "mfi": 59.1,
+        "obv": "Netral"
+      }
+    },
+    {
+      "ticker": "SMMA.JK",
+      "name": "",
+      "sector": "Unknown",
+      "sub_sector": "",
+      "price": 20550.0,
+      "harga_lot": 2055000,
+      "pe": 80.90233,
+      "pbv": 4.9442906,
+      "roe": 4.715,
+      "der": 0.47267000000000003,
+      "net_profit_margin": 3.9130002,
+      "market_cap": 130855506804736.0,
+      "yield_ttm": 0.0,
+      "div_streak": 9,
+      "div_amount_ttm": 0.0,
+      "revenue_cagr_3y": null,
+      "earnings_cagr_3y": 34.29690428115393,
+      "skor_total": 50,
+      "skor_raw": 34,
+      "label": "JUAL",
+      "sub_label": "JUAL — skor rendah",
+      "komponen": {
+        "A_kualitas": 20,
+        "B_dividen": 8,
+        "C_growth": 11,
+        "D_valuasi": 0,
+        "E_teknikal": 0
+      },
+      "penalti_total": -5,
+      "penalti_detail": [
+        "PER extreme (80.9x): -5"
+      ],
+      "alasan": [
+        "ROE 4.7%",
+        "Dividen 9 tahun berturut",
+        "MA: Di Atas MA200",
+        "MACD: Bearish",
+        "PER extreme (80.9x): -5"
+      ],
+      "data_completeness": 0.824,
+      "teknikal": {
+        "rsi": 14.5,
+        "macd": "Bearish",
+        "ma": "Di Atas MA200",
+        "vol_trend": "Normal",
+        "momentum": 3.0,
+        "mfi": 0.0,
         "obv": "Netral"
       }
     },
@@ -18902,54 +18901,6 @@
       }
     },
     {
-      "ticker": "BHAT.JK",
-      "name": "",
-      "sector": "Unknown",
-      "sub_sector": "",
-      "price": 1770.0,
-      "harga_lot": 177000,
-      "pe": null,
-      "pbv": 14.254995,
-      "roe": 0.151,
-      "der": 0.4471,
-      "net_profit_margin": -0.20299999000000002,
-      "market_cap": 8850000314368.0,
-      "yield_ttm": 0.0,
-      "div_streak": 0,
-      "div_amount_ttm": 0.0,
-      "revenue_cagr_3y": 66.00199402477278,
-      "earnings_cagr_3y": -72.01399425796133,
-      "skor_total": 38,
-      "skor_raw": 25,
-      "label": "JUAL",
-      "sub_label": "JUAL — banyak red flag",
-      "komponen": {
-        "A_kualitas": 16,
-        "B_dividen": 0,
-        "C_growth": 9,
-        "D_valuasi": 0,
-        "E_teknikal": 0
-      },
-      "penalti_total": 0,
-      "penalti_detail": [],
-      "alasan": [
-        "ROE 0.2%",
-        "Rev CAGR 3Y 66.0%",
-        "MA: Di Atas MA200",
-        "MACD: Bearish Lemah"
-      ],
-      "data_completeness": 0.824,
-      "teknikal": {
-        "rsi": 66.9,
-        "macd": "Bearish Lemah",
-        "ma": "Di Atas MA200",
-        "vol_trend": "Tidak Likuid",
-        "momentum": 0.0,
-        "mfi": null,
-        "obv": "Netral"
-      }
-    },
-    {
       "ticker": "CARE.JK",
       "name": "",
       "sector": "Unknown",
@@ -20765,58 +20716,6 @@
       }
     },
     {
-      "ticker": "PALM.JK",
-      "name": "",
-      "sector": "Consumer Non-Cyclical",
-      "sub_sector": "",
-      "price": 192.0,
-      "harga_lot": 19200,
-      "pe": null,
-      "pbv": 0.5254947,
-      "roe": -7.2989999999999995,
-      "der": 0.57901,
-      "net_profit_margin": 0.0,
-      "market_cap": 3020711788544.0,
-      "yield_ttm": 1.6666666666666667,
-      "div_streak": 1,
-      "div_amount_ttm": 3.2,
-      "revenue_cagr_3y": 147.73749426914867,
-      "earnings_cagr_3y": 97.55889795139383,
-      "skor_total": 33,
-      "skor_raw": 22,
-      "label": "JUAL",
-      "sub_label": "JUAL — fundamental buruk",
-      "komponen": {
-        "A_kualitas": 8,
-        "B_dividen": 3,
-        "C_growth": 14,
-        "D_valuasi": 7,
-        "E_teknikal": 0
-      },
-      "penalti_total": -10,
-      "penalti_detail": [
-        "ROE negatif (-7.3%): -10"
-      ],
-      "alasan": [
-        "Dividen ±Rp 3/lembar setahun (yield 1.7%)",
-        "Dividen 1 tahun berturut",
-        "Rev CAGR 3Y 147.7%",
-        "MA: Downtrend",
-        "MACD: Bearish",
-        "ROE negatif (-7.3%): -10"
-      ],
-      "data_completeness": 0.882,
-      "teknikal": {
-        "rsi": 25.3,
-        "macd": "Bearish",
-        "ma": "Downtrend",
-        "vol_trend": "Normal",
-        "momentum": -29.4,
-        "mfi": 6.0,
-        "obv": "Netral"
-      }
-    },
-    {
       "ticker": "PEHA.JK",
       "name": "",
       "sector": "Unknown",
@@ -22382,6 +22281,53 @@
       }
     },
     {
+      "ticker": "BHAT.JK",
+      "name": "",
+      "sector": "Unknown",
+      "sub_sector": "",
+      "price": 1770.0,
+      "harga_lot": 177000,
+      "pe": null,
+      "pbv": 14.254995,
+      "roe": 0.151,
+      "der": 0.4471,
+      "net_profit_margin": -0.20299999000000002,
+      "market_cap": 8850000314368.0,
+      "yield_ttm": 0.0,
+      "div_streak": 0,
+      "div_amount_ttm": 0.0,
+      "revenue_cagr_3y": null,
+      "earnings_cagr_3y": -72.01399425796133,
+      "skor_total": 27,
+      "skor_raw": 18,
+      "label": "JUAL",
+      "sub_label": "JUAL — banyak red flag",
+      "komponen": {
+        "A_kualitas": 16,
+        "B_dividen": 0,
+        "C_growth": 2,
+        "D_valuasi": 0,
+        "E_teknikal": 0
+      },
+      "penalti_total": 0,
+      "penalti_detail": [],
+      "alasan": [
+        "ROE 0.2%",
+        "MA: Di Atas MA200",
+        "MACD: Bearish Lemah"
+      ],
+      "data_completeness": 0.765,
+      "teknikal": {
+        "rsi": 66.9,
+        "macd": "Bearish Lemah",
+        "ma": "Di Atas MA200",
+        "vol_trend": "Tidak Likuid",
+        "momentum": 0.0,
+        "mfi": null,
+        "obv": "Netral"
+      }
+    },
+    {
       "ticker": "BSIM.JK",
       "name": "",
       "sector": "Financials",
@@ -23694,59 +23640,6 @@
       }
     },
     {
-      "ticker": "IMJS.JK",
-      "name": "",
-      "sector": "Unknown",
-      "sub_sector": "",
-      "price": 120.0,
-      "harga_lot": 12000,
-      "pe": 5.4421773,
-      "pbv": 0.23666258,
-      "roe": 1.7420000000000002,
-      "der": 4.86129,
-      "net_profit_margin": 3.479,
-      "market_cap": 1301911568384.0,
-      "yield_ttm": 0.29166666666666663,
-      "div_streak": 6,
-      "div_amount_ttm": 0.35,
-      "revenue_cagr_3y": 6.2331057911981125,
-      "earnings_cagr_3y": -5.37652793388852,
-      "skor_total": 24,
-      "skor_raw": 16,
-      "label": "JUAL",
-      "sub_label": "JUAL — banyak red flag",
-      "komponen": {
-        "A_kualitas": 10,
-        "B_dividen": 7,
-        "C_growth": 7,
-        "D_valuasi": 0,
-        "E_teknikal": 0
-      },
-      "penalti_total": -8,
-      "penalti_detail": [
-        "DER tinggi 4.9x: -8"
-      ],
-      "alasan": [
-        "ROE 1.7%",
-        "Dividen ±Rp 0/lembar setahun (yield 0.3%)",
-        "Dividen 6 tahun berturut",
-        "Rev CAGR 3Y 6.2%",
-        "MA: Downtrend",
-        "MACD: Bearish",
-        "DER tinggi 4.9x: -8"
-      ],
-      "data_completeness": 0.882,
-      "teknikal": {
-        "rsi": 23.3,
-        "macd": "Bearish",
-        "ma": "Downtrend",
-        "vol_trend": "Normal",
-        "momentum": -25.9,
-        "mfi": 36.8,
-        "obv": "Netral"
-      }
-    },
-    {
       "ticker": "PMJS.JK",
       "name": "",
       "sector": "Unknown",
@@ -24312,6 +24205,57 @@
         "momentum": -21.1,
         "mfi": 9.9,
         "obv": "Confirm Down"
+      }
+    },
+    {
+      "ticker": "PALM.JK",
+      "name": "",
+      "sector": "Consumer Non-Cyclical",
+      "sub_sector": "",
+      "price": 192.0,
+      "harga_lot": 19200,
+      "pe": null,
+      "pbv": 0.5254947,
+      "roe": -7.2989999999999995,
+      "der": 0.57901,
+      "net_profit_margin": 0.0,
+      "market_cap": 3020711788544.0,
+      "yield_ttm": 1.6666666666666667,
+      "div_streak": 1,
+      "div_amount_ttm": 3.2,
+      "revenue_cagr_3y": null,
+      "earnings_cagr_3y": 97.55889795139383,
+      "skor_total": 22,
+      "skor_raw": 15,
+      "label": "JUAL",
+      "sub_label": "JUAL — fundamental buruk",
+      "komponen": {
+        "A_kualitas": 8,
+        "B_dividen": 3,
+        "C_growth": 7,
+        "D_valuasi": 7,
+        "E_teknikal": 0
+      },
+      "penalti_total": -10,
+      "penalti_detail": [
+        "ROE negatif (-7.3%): -10"
+      ],
+      "alasan": [
+        "Dividen ±Rp 3/lembar setahun (yield 1.7%)",
+        "Dividen 1 tahun berturut",
+        "MA: Downtrend",
+        "MACD: Bearish",
+        "ROE negatif (-7.3%): -10"
+      ],
+      "data_completeness": 0.824,
+      "teknikal": {
+        "rsi": 25.3,
+        "macd": "Bearish",
+        "ma": "Downtrend",
+        "vol_trend": "Normal",
+        "momentum": -29.4,
+        "mfi": 6.0,
+        "obv": "Netral"
       }
     },
     {
@@ -24897,6 +24841,58 @@
         "vol_trend": "Normal",
         "momentum": -22.2,
         "mfi": 22.6,
+        "obv": "Netral"
+      }
+    },
+    {
+      "ticker": "IMJS.JK",
+      "name": "",
+      "sector": "Unknown",
+      "sub_sector": "",
+      "price": 120.0,
+      "harga_lot": 12000,
+      "pe": 5.4421773,
+      "pbv": 0.23666258,
+      "roe": 1.7420000000000002,
+      "der": 4.86129,
+      "net_profit_margin": 3.479,
+      "market_cap": 1301911568384.0,
+      "yield_ttm": 0.29166666666666663,
+      "div_streak": 6,
+      "div_amount_ttm": 0.35,
+      "revenue_cagr_3y": null,
+      "earnings_cagr_3y": -5.37652793388852,
+      "skor_total": 20,
+      "skor_raw": 13,
+      "label": "JUAL",
+      "sub_label": "JUAL — banyak red flag",
+      "komponen": {
+        "A_kualitas": 10,
+        "B_dividen": 7,
+        "C_growth": 4,
+        "D_valuasi": 0,
+        "E_teknikal": 0
+      },
+      "penalti_total": -8,
+      "penalti_detail": [
+        "DER tinggi 4.9x: -8"
+      ],
+      "alasan": [
+        "ROE 1.7%",
+        "Dividen ±Rp 0/lembar setahun (yield 0.3%)",
+        "Dividen 6 tahun berturut",
+        "MA: Downtrend",
+        "MACD: Bearish",
+        "DER tinggi 4.9x: -8"
+      ],
+      "data_completeness": 0.824,
+      "teknikal": {
+        "rsi": 23.3,
+        "macd": "Bearish",
+        "ma": "Downtrend",
+        "vol_trend": "Normal",
+        "momentum": -25.9,
+        "mfi": 36.8,
         "obv": "Netral"
       }
     },
@@ -27012,56 +27008,6 @@
       }
     },
     {
-      "ticker": "ASMI.JK",
-      "name": "",
-      "sector": "Unknown",
-      "sub_sector": "",
-      "price": 18.0,
-      "harga_lot": 1800,
-      "pe": null,
-      "pbv": 0.6015239,
-      "roe": -20.535999999999998,
-      "der": 1.05,
-      "net_profit_margin": -4.7199998,
-      "market_cap": 161250836480.0,
-      "yield_ttm": 0.0,
-      "div_streak": 0,
-      "div_amount_ttm": 0.0,
-      "revenue_cagr_3y": 28.646140226527006,
-      "earnings_cagr_3y": null,
-      "skor_total": 10,
-      "skor_raw": 7,
-      "label": "JUAL",
-      "sub_label": "JUAL — fundamental buruk",
-      "komponen": {
-        "A_kualitas": 9,
-        "B_dividen": 0,
-        "C_growth": 7,
-        "D_valuasi": 0,
-        "E_teknikal": 1
-      },
-      "penalti_total": -10,
-      "penalti_detail": [
-        "ROE negatif (-20.5%): -10"
-      ],
-      "alasan": [
-        "Rev CAGR 3Y 28.6%",
-        "MA: Downtrend",
-        "MACD: Bearish",
-        "ROE negatif (-20.5%): -10"
-      ],
-      "data_completeness": 0.765,
-      "teknikal": {
-        "rsi": 42.6,
-        "macd": "Bearish",
-        "ma": "Downtrend",
-        "vol_trend": "Normal",
-        "momentum": -5.3,
-        "mfi": 23.6,
-        "obv": "Confirm Down"
-      }
-    },
-    {
       "ticker": "BELL.JK",
       "name": "",
       "sector": "Unknown",
@@ -27951,57 +27897,6 @@
         "vol_trend": "Tidak Likuid",
         "momentum": 0.0,
         "mfi": null,
-        "obv": "Netral"
-      }
-    },
-    {
-      "ticker": "PADI.JK",
-      "name": "",
-      "sector": "Unknown",
-      "sub_sector": "",
-      "price": 26.0,
-      "harga_lot": 2600,
-      "pe": null,
-      "pbv": 1.3181909,
-      "roe": -10.719,
-      "der": null,
-      "net_profit_margin": -63.952,
-      "market_cap": 352786120704.0,
-      "yield_ttm": 0.0,
-      "div_streak": 1,
-      "div_amount_ttm": 0.0,
-      "revenue_cagr_3y": 69.04716484633218,
-      "earnings_cagr_3y": null,
-      "skor_total": 8,
-      "skor_raw": 5,
-      "label": "JUAL",
-      "sub_label": "JUAL — fundamental buruk",
-      "komponen": {
-        "A_kualitas": 5,
-        "B_dividen": 2,
-        "C_growth": 7,
-        "D_valuasi": 0,
-        "E_teknikal": 1
-      },
-      "penalti_total": -10,
-      "penalti_detail": [
-        "ROE negatif (-10.7%): -10"
-      ],
-      "alasan": [
-        "Dividen 1 tahun berturut",
-        "Rev CAGR 3Y 69.0%",
-        "MA: Downtrend",
-        "MACD: Bullish Lemah",
-        "ROE negatif (-10.7%): -10"
-      ],
-      "data_completeness": 0.706,
-      "teknikal": {
-        "rsi": 30.7,
-        "macd": "Bullish Lemah",
-        "ma": "Downtrend",
-        "vol_trend": "Normal",
-        "momentum": -35.0,
-        "mfi": 63.3,
         "obv": "Netral"
       }
     },
@@ -31030,6 +30925,55 @@
         "vol_trend": "Normal",
         "momentum": -68.1,
         "mfi": 73.5,
+        "obv": "Confirm Down"
+      }
+    },
+    {
+      "ticker": "ASMI.JK",
+      "name": "",
+      "sector": "Unknown",
+      "sub_sector": "",
+      "price": 18.0,
+      "harga_lot": 1800,
+      "pe": null,
+      "pbv": 0.6015239,
+      "roe": -20.535999999999998,
+      "der": 1.05,
+      "net_profit_margin": -4.7199998,
+      "market_cap": 161250836480.0,
+      "yield_ttm": 0.0,
+      "div_streak": 0,
+      "div_amount_ttm": 0.0,
+      "revenue_cagr_3y": null,
+      "earnings_cagr_3y": null,
+      "skor_total": 0,
+      "skor_raw": 0,
+      "label": "JUAL",
+      "sub_label": "JUAL — fundamental buruk",
+      "komponen": {
+        "A_kualitas": 9,
+        "B_dividen": 0,
+        "C_growth": 0,
+        "D_valuasi": 0,
+        "E_teknikal": 1
+      },
+      "penalti_total": -10,
+      "penalti_detail": [
+        "ROE negatif (-20.5%): -10"
+      ],
+      "alasan": [
+        "MA: Downtrend",
+        "MACD: Bearish",
+        "ROE negatif (-20.5%): -10"
+      ],
+      "data_completeness": 0.706,
+      "teknikal": {
+        "rsi": 42.6,
+        "macd": "Bearish",
+        "ma": "Downtrend",
+        "vol_trend": "Normal",
+        "momentum": -5.3,
+        "mfi": 23.6,
         "obv": "Confirm Down"
       }
     },
@@ -43256,6 +43200,58 @@
         "vol_trend": "Normal",
         "momentum": -62.7,
         "mfi": 25.0,
+        "obv": "Netral"
+      }
+    },
+    {
+      "ticker": "PADI.JK",
+      "name": "",
+      "sector": "Unknown",
+      "sub_sector": "",
+      "price": 26.0,
+      "harga_lot": 2600,
+      "pe": null,
+      "pbv": 1.3181909,
+      "roe": -10.719,
+      "der": null,
+      "net_profit_margin": -63.952,
+      "market_cap": 352786120704.0,
+      "yield_ttm": 0.0,
+      "div_streak": 1,
+      "div_amount_ttm": 0.0,
+      "revenue_cagr_3y": null,
+      "earnings_cagr_3y": null,
+      "skor_total": 0,
+      "skor_raw": 0,
+      "label": "JUAL",
+      "sub_label": "JUAL — fundamental buruk",
+      "komponen": {
+        "A_kualitas": 5,
+        "B_dividen": 2,
+        "C_growth": 0,
+        "D_valuasi": 0,
+        "E_teknikal": 1
+      },
+      "penalti_total": -25,
+      "penalti_detail": [
+        "ROE negatif (-10.7%): -10",
+        "Data rendah (65%): -15"
+      ],
+      "alasan": [
+        "Dividen 1 tahun berturut",
+        "MA: Downtrend",
+        "MACD: Bullish Lemah",
+        "ROE negatif (-10.7%): -10",
+        "Data rendah (65%): -15"
+      ],
+      "data_completeness": 0.647,
+      "teknikal": {
+        "rsi": 30.7,
+        "macd": "Bullish Lemah",
+        "ma": "Downtrend",
+        "vol_trend": "Normal",
+        "momentum": -35.0,
+        "mfi": 63.3,
         "obv": "Netral"
       }
     },
